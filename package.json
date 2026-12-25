@@ -1,0 +1,20 @@
+{
+  "name": "github-desktop-zh-cn",
+  "version": "1.0.0",
+  "description": "GitHub Desktop 简体中文非侵入式汉化插件：优先适配软件面板，完整支持仓库页面汉化，支持一键热切换随时关闭页面/全局汉化。",
+  "license": "MIT",
+  "keywords": [
+    "github-desktop",
+    "zh-cn",
+    "chinese",
+    "localization",
+    "i18n",
+    "plugin"
+  ],
+  "scripts": {
+    "install-plugin": "powershell -ExecutionPolicy Bypass -File scripts/install.ps1",
+    "uninstall-plugin": "powershell -ExecutionPolicy Bypass -File scripts/uninstall.ps1",
+    "status": "powershell -ExecutionPolicy Bypass -File scripts/status.ps1",
+    "validate": "node scripts/build-dictionaries.js --check"
+  }
+}
