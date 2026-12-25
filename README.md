@@ -1,6 +1,11 @@
-# GitHub Desktop 简体中文汉化插件 (`github-desktop-zh-cn`)
+# GitHub Desktop 简体中文汉化插件 (`github-desktop-zh-cn-richaoche-sketch-v1.0.0`)
 
-面向 **GitHub Desktop (Windows)** 的非侵入式简体中文汉化插件，基于官方 `app-3.6.7` 界面词条完整提取与分级翻译，**不修改 `main.js` / `renderer.js` 核心打包文件**，仅通过 `index.html` 加载轻量运行时插件，支持随时无损开关、一键还原原版。
+- **适用软件**：GitHub Desktop (Windows, 已完整适配 `app-3.6.7`)
+- **用途**：简体中文汉化（优先软件面板适配，完整覆盖仓库页面，页面汉化可随时关闭）
+- **作者**：`richaoche-sketch`
+- **版本**：`v1.0.0`
+
+面向 **GitHub Desktop (Windows)** 的非侵入式简体中文汉化插件，基于官方 `app-3.6.7` 界面词条完整提取与分级翻译，**不修改 `main.js` / `renderer.js` 核心打包文件**，默认直连本地插件目录且备份存于当前盘（**不占用 C 盘空间**），支持随时无损开关、一键还原原版。
 
 ## 核心特性
 

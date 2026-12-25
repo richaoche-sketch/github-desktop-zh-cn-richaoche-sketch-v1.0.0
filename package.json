@@ -1,7 +1,12 @@
 {
-  "name": "github-desktop-zh-cn",
+  "name": "github-desktop-zh-cn-richaoche-sketch-v1.0.0",
   "version": "1.0.0",
   "description": "GitHub Desktop 简体中文非侵入式汉化插件：优先适配软件面板，完整支持仓库页面汉化，支持一键热切换随时关闭页面/全局汉化。",
+  "author": "richaoche-sketch",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/richaoche-sketch/github-desktop-zh-cn-richaoche-sketch-v1.0.0.git"
+  },
   "license": "MIT",
   "keywords": [
     "github-desktop",
